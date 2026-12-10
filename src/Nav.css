@@ -1,0 +1,49 @@
+nav {
+    background-color: #084d85;
+    width: auto;
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 6px 12px;
+}
+
+@media (hover: hover) {
+    nav a:hover {
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 6px;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        gap: 8px;
+        padding: 10px 0px;
+        width: 100%;
+        border-radius: 0 0 8px 8px;
+        
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 4px 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        
+        flex-wrap: wrap;   
+        
+    }
+}

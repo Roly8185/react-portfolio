@@ -1,0 +1,26 @@
+.Clima {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.Clima h2{
+    color: #0a5c9e;
+    margin-bottom: 20px;
+}
+
+.Clima div {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.Clima p {
+    font-size: 16px;
+    color: #333333;
+    font-weight: 500;
+}

@@ -1,0 +1,20 @@
+.App-SobreMi {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+    margin-bottom: 20px;
+    
+}
+
+.App-SobreMi h2 {
+    color: #0a5c9e;
+    margin-bottom: 10px;
+    
+}
+
+.App-SobreMi p {
+    color: #333333;
+    line-height: 1.6; 
+    
+}

@@ -1,0 +1,35 @@
+.Habilidades {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+    margin-bottom: 20px;
+}
+
+.Habilidades h2{
+    color: #0a5c9e;
+    margin-bottom: 10px;
+       
+}
+
+.Habilidades ul{
+    list-style-position: inside;
+    padding: 0;
+}
+
+.Habilidades li{
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.Habilidades li:last-of-type{
+    border-bottom: none;
+}
+
+@media (max-width: 480px) {
+    .nav {
+        flex-direction: column;
+       
+    }
+}
+

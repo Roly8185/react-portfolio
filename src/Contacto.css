@@ -1,0 +1,70 @@
+.Contacto {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+    margin-bottom: 20px;
+
+}
+
+.Contacto h2 {
+    color: #0a5c9e;
+    margin-bottom: 15px;
+}
+
+.Contacto label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.Contacto input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.Contacto textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-top: 5px;
+    height: 100px;
+    resize: vertical;
+}
+
+.Contacto button {
+    margin-top: 15px;
+    padding: 10px 25px;
+    background-color: #0a5c9e;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    margin-bottom: 5px;
+}
+
+.Contacto button:hover {
+    background-color: #2980b9;
+}
+
+.Contacto small {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+    margin-top: 15px;
+    padding: 10px;
+}
+
+.Contacto p {
+    padding: 10px;
+}

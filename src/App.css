@@ -1,0 +1,27 @@
+*{
+ box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  font-family: arial, sans-serif;
+  background-color: #f0f0f0;
+  padding: 20px;
+}
+
+.App{
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+@media (max-width: 768px) {
+    body {
+      padding: 10ps;
+    }
+
+}
