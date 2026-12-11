@@ -3,7 +3,7 @@ import { useEffect } from "react";
 import './Clima.css';
 
 function Clima (){
-    const apiKey = "a09196a708acecc9ef8a6c116cdf2a11";
+    const apiKey = process.env.REACT_APP_WEATHER_API_KEY;
     const ciudad = "Santa Cruz de la Sierra";
     const url = `https://api.openweathermap.org/data/2.5/weather?q=Santa+Cruz+de+la+Sierra,BO&appid=${apiKey}&units=metric&lang=es`;
     const[clima, setClima] = useState(null);
